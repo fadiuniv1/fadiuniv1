@@ -18,7 +18,7 @@
 
 ---
 
-## 👋 Hi, I'm Fadi
+## Hi, I'm Fadi
 
 I'm a software engineering student at **Tel-Hai Tech College** (Oct 2025 – Aug 2027), based in Kiryat Shmona, Israel. I like the unglamorous part of engineering: making systems reliable, making tools smaller, and making work reviewable.
 
@@ -29,7 +29,7 @@ I'm currently looking for a **junior software / platform engineering role** wher
 
 ---
 
-## 🛠 What I can actually do
+## What I work with
 
 | Area | Details |
 | --- | --- |
@@ -42,7 +42,7 @@ I'm currently looking for a **junior software / platform engineering role** wher
 
 ---
 
-## 🚀 Featured project — contextpack
+## Featured project: contextpack
 
 **Pack a repository into a clean, token-budgeted Markdown file you can paste into any LLM or coding agent.**
 
@@ -50,7 +50,7 @@ I'm currently looking for a **junior software / platform engineering role** wher
 - Respects nested .gitignore and .ignore rules.
 - Ranks useful files first: source → docs → config → tests.
 - Redacts common secrets: API_KEY values, sk- and ghp_ tokens, AWS keys, JWTs, private key blocks.
-- **--diff** mode packs only changed files — useful for code-review prompts.
+- `--diff` mode packs only changed files — useful for code-review prompts.
 - MIT licensed. Requires Node.js 18+.
 
 ~~~bash
@@ -62,11 +62,15 @@ npx contextpack-cli . --diff main --focus 'src/**' -o pr-context.md
 
 ---
 
-## 📦 Selected repositories
+## Selected repositories
 
 | Repository | Description |
 | --- | --- |
 | [contextpack](https://github.com/fadiuniv1/contextpack) | Token-budgeted repo packer for LLMs — zero dependencies |
+| [agent-bridge-public](https://github.com/fadiuniv1/agent-bridge-public) | FastAPI bridge that runs tools and chat jobs on a local Ubuntu machine |
+| [MY_local_AI_project_public](https://github.com/fadiuniv1/MY_local_AI_project_public) | Jetpack Compose client for the bridge over Tailscale |
+| [npm-posture](https://github.com/fadiuniv1/npm-posture) | Zero-dependency checker for npm v12 security defaults |
+| [issuegap](https://github.com/fadiuniv1/issuegap) | Finds unreported bugs in a repo and checks GitHub for duplicates |
 | [qa-log-analyzer](https://github.com/fadiuniv1/qa-log-analyzer) | Python log analysis script |
 | [ig_username_checker](https://github.com/fadiuniv1/ig_username_checker) | Python username availability checker |
 | [fadi-portfolio](https://github.com/fadiuniv1/fadi-portfolio) | Personal portfolio site (HTML/CSS/JS) |
@@ -76,16 +80,16 @@ I also fork projects to study them — agent skill libraries, bioinformatics too
 
 ---
 
-## 📈 Currently
+## Currently
 
-- 🎓 Studying software engineering at Tel-Hai Tech College
-- 🔨 Building and documenting small CLI tools
-- 🔍 Open to junior roles: **Software Engineer · DevOps · Platform / Systems Engineer**
-- 🤝 Happy to collaborate on Python, Java, Linux and developer tooling
+- Studying software engineering at Tel-Hai Tech College
+- Building and documenting small CLI tools
+- Open to junior roles: **Software Engineer · DevOps · Platform / Systems Engineer**
+- Happy to collaborate on Python, Java, Linux and developer tooling
 
 ---
 
-## 📫 Get in touch
+## Get in touch
 
 - Email: [fadiuniv1@gmail.com](mailto:fadiuniv1@gmail.com)
 - LinkedIn: [in/fadi1as](https://www.linkedin.com/in/fadi1as/)
