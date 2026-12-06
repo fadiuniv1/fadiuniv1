@@ -37,6 +37,8 @@ I'm looking for a **junior software / platform / DevOps role** where Linux, Pyth
 
 - [npm-posture](https://github.com/fadiuniv1/npm-posture) — zero-dependency checker for npm v12 security defaults.
 - [issuegap](https://github.com/fadiuniv1/issuegap) — finds unreported bugs in a repo and checks GitHub for duplicates.
+- [prsweep](https://github.com/fadiuniv1/prsweep) — read-only sweep of open PRs, shows only what changed since the last run.
+- [tgnotifier](https://github.com/fadiuniv1/tgnotifier) — one-file Telegram watcher for GitHub PRs, alerts only on change.
 - [qa-log-analyzer](https://github.com/fadiuniv1/qa-log-analyzer) — Python log analysis CLI.
 - [ig_username_checker](https://github.com/fadiuniv1/ig_username_checker) — Python username availability checker.
 - [fadi-portfolio](https://github.com/fadiuniv1/fadi-portfolio) — personal portfolio site.
