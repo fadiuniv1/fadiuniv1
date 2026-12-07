@@ -20,7 +20,7 @@
 
 ## About
 
-Software engineering student at **Tel-Hai Tech College** (Oct 2025 - Aug 2027), based in Kiryat Shmona, Israel. I build small, practical tools and like the unglamorous part of engineering: making systems reliable, making tools smaller, and making work reviewable.
+Software engineering student . I build small, practical tools and like the unglamorous part of engineering: making systems reliable, making tools smaller, and making work reviewable.
 
 I'm looking for a **junior software / platform / DevOps role** where Linux, Python/Java, and automation actually matter.
 
