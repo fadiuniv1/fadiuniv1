@@ -31,7 +31,6 @@ I'm looking for a **junior software / platform / DevOps role** where Linux, Pyth
 | [contextpack](https://github.com/fadiuniv1/contextpack) | Packs a repo into a token-budgeted Markdown context for LLMs/coding agents. Local-only, zero runtime deps, secret redaction, gitignore-aware. | Node.js CLI |
 | [agent-bridge-public](https://github.com/fadiuniv1/agent-bridge-public) | FastAPI bridge that runs tools/chat jobs on a local Ubuntu machine (with tests/CI and safe execution controls). | Python, FastAPI |
 | [MY_local_AI_project_public](https://github.com/fadiuniv1/MY_local_AI_project_public) | Jetpack Compose Android client for the bridge over Tailscale. | Kotlin, Android |
-| [ToolReplay](https://github.com/fadiuniv1/ToolReplay) | Audits AI agent tool-call transcripts: hash-chain sealing, deterministic replay, scope overreach checks. | Python CLI |
 
 ## Other projects
 
